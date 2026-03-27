@@ -1,20 +1,24 @@
-h1 {
+h1 { lang="en"
   color: hsla(240, 100%, 100%, 5);
+  font-family: "Arial", sans-serif;
 }
 
 p {
   color: red;
 }
 
-body {
-  background-color: dodgerblue;
+.orange-text {
+  color: orange;
+  font-weight: bold;
+  font-size: 1.2rem;
 }
-.purple-text {
-  color: purple;
+
+.first-passage{
+  color: orange;
+  font-weight: bold;
+  font-size: 1.2rem;
 }
-.important {
-  color: rgba(0, 0, 0, 255);
-}
+
 #lead-paragraph {
   font-weight: bold;
 }
@@ -23,18 +27,43 @@ body {
   background-color: #0000FF;
 }
 
-a[href="https://imagecomics.com/"]{
-  background-color: orange;
+a[href="https://en.wikipedia.org/wiki/List_of_career_achievements_by_Michael_Jordan?"]:hover{
+  color: red;
   padding: 1rem;
+  text-decoration: underline;
+  font-family:"Times New Roman", serif;
+  font-size: 1.2rem;
 }
 
-a[href="http://storm.wnba.com/"]{
-  background-color: blue;
+a[href="https://en.wikipedia.org/wiki/List_of_career_achievements_by_Michael_Jordan?"]{
+  position: relative;
+  top: 100px;
+  color: dodgerblue;
+  text-decoration: none;
+  font-family:"Times New Roman", serif;
+  font-size: 1.2rem;
+}
+
+a[href="https://en.wikipedia.org/wiki/Michael_Jordan"]:hover{
+  color:red;
+  padding: 1rem;
+  text-decoration: underline;
+  font-family:"Times New Roman", serif;
+  font-size: 1.2rem;
+}
+
+a[href="https://en.wikipedia.org/wiki/Michael_Jordan"]{
+  position: relative;
+  top: 100px;
+  color: green;
+  text-decoration:none;
+  font-family:"Times New Roman", serif;
+  font-size: 1.2rem;
 }
 
 h1 {
-  color: red;
-  border-style: solid;
+  color: black;
+  border-style: dashed;
   border-width: 1 px;
   border-color: red;
 }
@@ -43,13 +72,63 @@ p.important {
   width: 75%
 }
 
-img {
-  border-style: dashed;
-  border-color: orange;
-  border-width: 3px;
-  width: 20%;
-  margin: 0 10px 10px 0;
-  position: relative;
-  top: -10px;
-  left: -720px;
+.paragraph-1-head {
+  margin-top: 200px;
+  font-family: "Times New Roman", serif;
 }
+
+.paragraph-2-head {
+  font-family: "Times New Roman", serif;
+  margin-top: 50px;
+}
+
+.labeled-glories {
+  color: orange;
+  font-weight: bold;
+  font-size: 1.2rem;
+  line-height: 2;
+}
+
+.mentality {
+  color: orange;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.paragraph-3-head {
+  font-family:"Times New Roman", serif;
+  margin-top: 50px;
+}
+
+.quote {
+  border-style: solid;
+  border-width: 3px;
+  border-color: red;
+  color: black;
+  text-align: center;
+  font-size: 1.5rem;
+  font-style: italic;
+  margin: 40px 0;
+  font-family:"Times New Roman", serif;
+}
+
+.dunk {
+  border-style: dashed;
+  border-color: red;
+  border-width: 3px;
+  width: 25%;
+  display: block;
+  position: relative;
+  top: -730px;
+  left: 830px;
+}
+
+.champion {
+  border-style: dashed;
+  border-color: red;
+  border-width: 3px;
+  width: 25%;
+  display: block;
+  position: relative;
+  top: -1688px;
+  left: 700px;
